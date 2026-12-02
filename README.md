@@ -25,7 +25,6 @@
 ```python
 sadegh = {
   "role"     : "ML Researcher + Software Engineer",
-  "lab"      : "Neuroengineering Lab @ SBU",
   "focus"    : ["Medical Image Analysis",
                 "Multimodal VLMs",
                 "GI Endoscopy AI"],
